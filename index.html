@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Counter Game</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      color: #fff;
+    }
+
+    h1 {
+      font-size: 3rem;
+      margin: 20px 0;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+
+    input {
+      padding: 12px 20px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 30px;
+      margin-bottom: 20px;
+      text-align: center;
+      outline: none;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    button {
+      padding: 15px 30px;
+      margin: 10px;
+      font-size: 1.2rem;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    }
+
+    .btn1 {
+      background-color: #28a745;
+      color: #fff;
+    }
+
+    .btn1:hover {
+      background-color: #218838;
+      transform: scale(1.05);
+    }
+
+    .btn2 {
+      background-color: #dc3545;
+      color: #fff;
+    }
+
+    .btn2:hover {
+      background-color: #c82333;
+      transform: scale(1.05);
+    }
+
+    .btn3 {
+      background-color: #ffc107;
+      color: #333;
+    }
+
+    .btn3:hover {
+      background-color: #e0a800;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Counter Game :</h1>
+  <input type="number" id="inputNumber" placeholder="Enter number" />
+  <h1 class="hero">0</h1>
+  <button class="btn1">Add</button>
+  <button class="btn2">Subtract</button>
+  <button class="btn3">Reset</button>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
+
